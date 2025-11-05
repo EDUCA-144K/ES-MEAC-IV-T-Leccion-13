@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección 13 - ¡Elijan Hoy! | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f7f9; padding: 20px; position: relative; }
+    h1 { text-align: center; color: #2c3e50; }
+    .versiculo { background-color: #fff; border-left: 5px solid #34495e; padding: 15px; margin-bottom: 20px; font-style: italic; }
+    .boton, .sub-boton, .volver {
+      display: flex; align-items: center; gap: 10px; width: 100%; padding: 15px;
+      margin: 10px 0; font-size: 16px; background-color: #3498db;
+      color: white; border: none; border-radius: 8px; cursor: pointer;
+      text-align: left;
+    }
+    .sub-boton { background-color: #27ae60; }
+    .volver { background-color: #7f8c8d; }
+    .boton:hover, .sub-boton:hover, .volver:hover { opacity: 0.9; }
+    .contenido, .sub-contenido {
+      display: none; padding: 15px; background-color: #ffffff;
+      border: 2px solid #2980b9; border-radius: 8px; margin-bottom: 20px;
+    }
+    .color-dot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+    .dot-yellow { background-color: yellow; }
+    .dot-blue { background-color: navy; }
+    .dot-green { background-color: green; }
+    .dot-red { background-color: red; }
+    ul { margin-top: 10px; }
+    .marca { position: fixed; bottom: 10px; right: 20px; color: #888; font-weight: bold; }
+    .ejemplo { color: #555; font-style: italic; margin-top: 8px; }
+    .desarrollo { margin-top: 6px; color: #333; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Lección 13: ¡Elijan Hoy! - Guía Interactiva MEAC</h1>
+  <div class="versiculo">
+    “Y si les parece mal servir al Señor, entonces elijan hoy a quien servir [...] que yo y mi casa serviremos al Señor”<br>
+    <strong>Josué 24:15</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿A qué has dicho "Sí" o "No" esta semana que te acercó o alejó de Dios?</p>
+    <p class="ejemplo">Ejemplo 1: "Dije 'Sí' a ayudar a un vecino en necesidad, sentí que honré a Dios."</p>
+    <p class="ejemplo">Ejemplo 2: "Ignoré el impulso de orar, fue un 'No' silencioso al Señor."</p>
+  </div>
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Actividad:</strong> El maestro pide que todos cierren los ojos y levanten la mano si alguna vez han hecho una promesa a Dios. Luego se reflexiona: ¿Cumplimos esas promesas?</p>
+    <p class="ejemplo">Ejemplo 1: "Prometí leer más la Biblia y no fui constante."</p>
+    <p class="ejemplo">Ejemplo 2: "Oré por alguien y Dios contestó. Fue una respuesta a una promesa cumplida."</p>
+  </div>
+
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Josué 24:1-13<br>
+      <span class="desarrollo">Dios recuerda su fidelidad en la historia de Israel: él los guió, protegió y bendijo.</span><br>
+      Josué 24:14-15<br>
+      <span class="desarrollo">El pueblo debe elegir a quién servir. Josué da testimonio: "yo y mi casa serviremos al Señor".</span><br>
+      Josué 24:16-24<br>
+      <span class="desarrollo">El pueblo afirma su lealtad a Dios. Josué los llama a desechar sus ídolos.</span><br>
+      Josué 24:25-33<br>
+      <span class="desarrollo">Josué concluye su vida con firmeza espiritual. La decisión del pueblo queda registrada.</span>
+    </p>
+  </div>
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Por qué Josué llama al pueblo a una decisión radical?</li>
+      <p class="ejemplo">Ejemplo 1: "Porque sabía lo fácil que era olvidar el compromiso con Dios."</p>
+      <p class="ejemplo">Ejemplo 2: "Porque cada generación debe renovar su pacto."</p>
+      <li>¿Qué significa para ti decir: "yo y mi casa serviremos al Señor"?</li>
+      <p class="ejemplo">Ejemplo 1: "Liderar con ejemplo espiritual en mi hogar."</p>
+      <p class="ejemplo">Ejemplo 2: "Poner a Dios como prioridad familiar."</p>
+    </ul>
+  </div>
+
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Está mi corazón dividido o inclinado plenamente al Señor?</p>
+    <p class="ejemplo">Ejemplo 1: "A veces sirvo con rutina, pero quiero volver a la pasión original."</p>
+    <p class="ejemplo">Ejemplo 2: "Me doy cuenta de que Dios merece una entrega sincera y completa."</p>
+  </div>
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración:</strong> El maestro dirige una oración pidiendo compromiso total al Señor como familia de fe.</p>
+  </div>
+
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Cada miembro se compromete a repetir Josué 24:15 diariamente en su hogar por una semana.</p>
+    <p class="ejemplo">Ejemplo 1: "Lo diré al iniciar la devoción familiar."</p>
+    <p class="ejemplo">Ejemplo 2: "Lo colocaré como fondo de pantalla del celular."</p>
+  </div>
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad:</strong> En voz alta y juntos, todos repiten: "Yo y mi casa serviremos al Señor". Luego escriben mentalmente en su corazón esa frase como compromiso colectivo.</p>
+    <p class="ejemplo">Ejemplo 1: "Dije la frase con sinceridad frente a mi grupo."</p>
+    <p class="ejemplo">Ejemplo 2: "Me sentí motivado a renovar mi fidelidad a Dios."</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+  <script>
+    function mostrarSeccion(id) {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById(id).style.display = 'block';
+    }
+    function mostrarDetalle(id) {
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+    function volverInicio() {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'block';
+    }
+    function ocultarTodo() {
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display = 'none');
+    }
+  </script>
+</body>
+</html>
